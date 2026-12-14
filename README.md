@@ -27,6 +27,6 @@ Open `index.html` in a modern browser.
 This is a functional static website starter, not a deployed live website. It does not include a database, CMS, user accounts or a hosted form-processing backend. The contact form is deliberately not configured with an invented company email address.
 
 ## GitHub Pages
-This static site should be published from the `main` branch root of its own repository. Keep it separate from the Bakone Men's Club repository so its Pages deployment and custom domain do not replace that site. In the new repository's Settings → Pages, choose “Deploy from a branch”, then select `main` and `/ (root)`.
+This site is published from the `main` branch root of its own repository at https://mphodigashoa.github.io/climagen-livestock/. Keep it separate from the Bakone Men's Club repository so its Pages deployment and custom domain do not replace that site.
 
 The custom domain is not configured yet. First confirm that HostAfrica has completed the registration, then set the custom domain in the new repository's Pages settings and configure its DNS records in HostAfrica.
